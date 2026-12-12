@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
-  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.16.apk",
-  "notes": "新增隐私政策、用户协议与开源许可页面，设置里可直接查看。"
+  "versionCode": 28,
+  "versionName": "2.17",
+  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.17.apk",
+  "notes": "新增：设置 → 外观可选择自定义背景图片；桌面悬浮球连点三下即可收起，设置里随时能重新打开。"
 }
