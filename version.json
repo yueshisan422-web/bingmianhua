@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
-  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.15.apk",
-  "notes": "检查更新改为读取 GitHub API，不再受 CDN 缓存影响；安装包改用带版本号的文件名。"
+  "versionCode": 27,
+  "versionName": "2.16",
+  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.16.apk",
+  "notes": "新增隐私政策、用户协议与开源许可页面，设置里可直接查看。"
 }
