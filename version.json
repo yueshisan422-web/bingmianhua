@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.18",
-  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.18.apk",
-  "notes": "更新公告已补上本次改动。新增：设置 → 外观可选择自定义背景图片；桌面悬浮球连点三下即可收起。"
+  "versionCode": 30,
+  "versionName": "2.19",
+  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.19.apk",
+  "notes": "精细调节改为按 1 为单位微调，点右侧数值可直接输入精确值；更新公告已同步。"
 }
