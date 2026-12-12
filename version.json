@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.14",
-  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.14.apk",
-  "notes": "设置图标改为齿轮；去掉联系方式与滑动切页；导航栏动画修复；文案更贴近普通用户。"
+  "versionCode": 26,
+  "versionName": "2.15",
+  "url": "https://cdn.jsdelivr.net/gh/yueshisan422-web/bingmianhua@main/weaknet-2.15.apk",
+  "notes": "检查更新改为读取 GitHub API，不再受 CDN 缓存影响；安装包改用带版本号的文件名。"
 }
